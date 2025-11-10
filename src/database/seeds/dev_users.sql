@@ -1,0 +1,16 @@
+USE legend_cables;
+
+-- Insert test users
+INSERT INTO users (phone_number) VALUES 
+    ('+250788787878'),
+    ('+250799999999'),
+    ('+250777777777')
+ON DUPLICATE KEY UPDATE updated_at = CURRENT_TIMESTAMP;
+
+-- Insert test scans
+INSERT INTO scans (logged_in_phone, scanned_phone, scanned_at) VALUES 
+    ('+250788787878', '+250799999999', DATE_SUB(NOW(), INTERVAL 1 DAY)),
+    ('+250788787878', '+250777777777', DATE_SUB(NOW(), INTERVAL 2 HOUR)),
+    ('+250788787878', '+250799999999', DATE_SUB(NOW(), INTERVAL 30 MINUTE)),
+    ('+250799999999', '+250788787878', DATE_SUB(NOW(), INTERVAL 3 DAY)),
+    ('+250777777777', '+250788787878', DATE_SUB(NOW(), INTERVAL 1 HOUR));

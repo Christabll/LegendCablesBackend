@@ -1,0 +1,17 @@
+{"level":"info","message":"✅ SQLite database connected at 2025-11-10 09:41:50","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"📁 Database file: /app/data/legend_cables.db","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"Running migration: 001_initial_schema.sql","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"✅ Migration 001_initial_schema.sql completed","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"✅ All migrations completed","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"✅ Database connected successfully","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"📍 Environment: development","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"🔗 API: http://localhost:5000/api/v1","service":"api","timestamp":"2025-11-10 09:41:50"}
+{"level":"info","message":"👋 SIGTERM received. Shutting down gracefully...","service":"api","timestamp":"2025-11-10 10:10:08"}
+{"level":"info","message":"✅ SQLite database connected at 2025-11-10 10:10:11","service":"api","timestamp":"2025-11-10 10:10:11"}
+{"level":"info","message":"📁 Database file: /app/data/legend_cables.db","service":"api","timestamp":"2025-11-10 10:10:11"}
+{"level":"info","message":"✅ All migrations completed","service":"api","timestamp":"2025-11-10 10:10:11"}
+{"level":"info","message":"✅ Database connected successfully","service":"api","timestamp":"2025-11-10 10:10:11"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"api","timestamp":"2025-11-10 10:10:11"}
+{"level":"info","message":"📍 Environment: development","service":"api","timestamp":"2025-11-10 10:10:11"}
+{"level":"info","message":"🔗 API: http://localhost:5000/api/v1","service":"api","timestamp":"2025-11-10 10:10:11"}

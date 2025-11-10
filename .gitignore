@@ -1,0 +1,10 @@
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# SQLite database
+data/
+*.db
+*.db-journal
